@@ -18,7 +18,7 @@ spec:
         app: simple-go
     spec:
       containers:
-      - image: docker.io/rishabh1234/simple-go:9a9a4165964bf5692f0d194379d7458f2c56da73
+      - image: quay.io/dipakkarde/simple-go:69ee372c2833676804b7c441a56811ac20f43f46
         name: simple-go
         resources: {}
 status: {}
