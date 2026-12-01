@@ -17,5 +17,5 @@ func main() {
 }
 
 func HelloServer(w http.ResponseWriter, r *http.Request) {
-	fmt.Fprint(w, "Hello World from Dipak ! Testing PipelineRun")
+	fmt.Fprint(w, "Hello World from Dipak Karde ! Testing PipelineRun")
 }
