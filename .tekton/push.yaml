@@ -18,7 +18,7 @@ spec:
     - name: git-revision
       value: "{{ revision }}"
     - name: image-url
-      value: docker.io/rishabh1234/simple-go
+      value: quay.io/dipakkarde/simple-go
     - name: image-tag
       value: latest
     - name: deployment-file
