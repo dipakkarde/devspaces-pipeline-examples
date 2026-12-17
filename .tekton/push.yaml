@@ -192,8 +192,8 @@ spec:
                 new_image=`echo $(params.image-url):$(params.git-revision)`
                 sed -i "s# $old_image# $new_image#g" manifests/deployment.yaml
 
-                git config user.email "rishabhsvats@gmail.com"
-                git config user.name "rishabhsvats"
+                git config user.email "dkarde@redhat.com"
+                git config user.name "dipakkarde"
                 git add $(params.file)
                 cat manifests/deployment.yaml
                 git commit -m "Update image to $(params.image)"
