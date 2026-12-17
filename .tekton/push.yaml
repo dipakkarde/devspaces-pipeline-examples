@@ -127,7 +127,7 @@ spec:
                 CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build $(params.flags) $(params.packages)
         params:
           - name: package
-            value: "https://github.com/rishabhsvats/devspaces-pipeline-examples"
+            value: "https://github.com/dipakkarde/devspaces-pipeline-examples"
           - name: packages
             value: "."
         workspaces:
