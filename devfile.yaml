@@ -10,3 +10,12 @@ components:
       cpuLimit: '1'
       cpuRequest: '0.5'
       mountSources: true
+commands:
+  - id: set-pull-rebase
+    exec:
+      component: tools
+      commandLine: git config pull.rebase true
+      workingDir: ${PROJECT_SOURCE}
+events:
+  postStart:
+    - set-pull-rebase
