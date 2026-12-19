@@ -18,7 +18,7 @@ spec:
         app: simple-go
     spec:
       containers:
-      - image: quay.io/dipakkarde/simple-go:717982d70d891c25a736f0b3f9af1e2bf878879a
+      - image: quay.io/dipakkarde/simple-go:3f1615b063863a49c92f0edee0c020dc91715bbc
         name: simple-go
         resources: {}
 status: {}
