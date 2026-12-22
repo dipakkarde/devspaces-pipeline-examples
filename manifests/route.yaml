@@ -6,7 +6,7 @@ metadata:
 spec:
   to:
     kind: Service
-    name: simple-go-app-route
+    name: simple-go
     weight: 100
   port:
     targetPort: 8080
