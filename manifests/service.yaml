@@ -3,7 +3,7 @@ kind: Service
 metadata:
   creationTimestamp: null
   labels:
-    app: simple-go
+    app: simple-go-app-svc
   name: simple-go
 spec:
   ports:
